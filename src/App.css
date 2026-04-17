@@ -1,38 +1,184 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Fond et Container (on garde ce qu'on a fait avant) */
+.container {
+  background-image: url('salon.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* La carte du formulaire (on l'améliore) */
+.form-card {
+  background: rgba(30, 30, 30, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  color: white;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.form-card h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Style des groupes d'inputs */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #ccc;
+}
+
+/* Style des champs de saisie (inputs) */
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: rgba(255, 255, 255, 0.1); /* Fond légèrement transparent */
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Bordure discrète */
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  box-sizing: border-box; /* Important pour que le padding ne casse pas la largeur */
+}
+
+/* Pour le placeholder (le texte gris par défaut) */
+.input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Quand on clique dans le champ */
+.input-group input:focus {
+  outline: none;
+  border-color: #f39c12; /* Une couleur d'accent (orange) */
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Le bouton de test */
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #f39c12; /* Orange */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #e67e22; /* Orange plus foncé au survol */
+}
+
+/* Titres de section comme sur la maquette */
+.section-title {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #f39c12;
+  margin: 20px 0 10px 0;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 5px;
+}
+
+/* Mettre Nom et Prénom sur la même ligne */
+.row {
+  display: flex;
+  gap: 15px;
+}
+.row .input-group {
+  flex: 1;
+}
+
+/* Style pour les boutons radio */
+.radio-group {
+  margin-bottom: 15px;
+  display: flex;
+  gap: 20px;
+}
+.radio-group label {
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* Style pour le champ message (textarea) */
+textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: white;
+  padding: 10px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+
+/* style pour las tags */
+
+.dispo-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.dispo-controls select {
+  flex: 1;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px; /* Bords très arrondis comme sur la maquette */
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.add-dispo-btn {
+  background-color: #5c5edc; /* Bleu comme sur la maquette */
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.8rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dispo-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tag span {
+  cursor: pointer;
+  font-weight: bold;
+  color: #ff4d4d;
 }

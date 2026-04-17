@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+** Test Technique - Majordhom ** 
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+    1. Un court résumé sur moi
+        - Prénom : ISSIAKA
+        - Nom : SACKO
+        - Formation en cours: Master 1 Informatique
+        - Durée de stage souhaitée : 2 mois de stage minimum et 4 mois maximum selon vos besoins
+        - Lien vers mes profils : https://github.com/KandjouraCoder/
 
-## Available Scripts
+    2. Stack technique & choix
+        - Framework utilisé: React.js
+            . J'ai choisi React pour sa gestion efficace des composants et de l'état du formulaire.
+        - Base de données : Firebase Cloud Firestore.
+            . Utilisé pour le stockage en temps réel des messages de contact.
+        - Outils: Firebase.
+            . Pour assurer la liaison entre le Front-end et le Back-end.
+        - Librairies : CSS Standard
+            . Pour réaliser une intégration fidèle à la maquette fournie.
 
-In the project directory, you can run:
+    3. Lancement du projet 
+        - Pour lancer le projet localement :
+            . Cloner le dépôt.
+            . Installer les dépendances : npm install.
+            . Lancer le projet : npm start.
+            . Le projet sera disponible sur http://localhost:3000.
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+    4. Questions
+        - Avez-vous trouvé l’exercice facile ou difficile ? Qu’est-ce qui vous a posé problème ?
+            . L'exercice était intéressant. La principale difficulté a été la configuration initiale de 
+                Firebase et la gestion des règles de sécurité pour permettre l'envoi des données sans 
+                erreur de facturation ou de permissions.
+            . L'un des défis techniques a été l'ajustement des dimensions du formulaire. 
+                Initialement, le contenu du formulaire dépassait légèrement la taille du container 
+                principal (problème de débordement ou overflow). J'ai dû ajuster les marges (padding), 
+                les hauteurs (height) et utiliser des propriétés CSS comme box-sizing: border-box pour 
+                m'assurer que l'intégralité du formulaire reste visible et centrée, même avec l'ajout 
+                dynamique des tags de disponibilité.
+        - Avez-vous appris de nouveaux outils pour répondre à l’exercice ?
+            . Oui, j'ai approfondi l'utilisation de Cloud Firestore pour la gestion d'une base de 
+                données NoSQL en temps réel.
+        - Quelle est la place du développement web dans votre cursus de formation ?
+            . C'est le cœur de ma formation, avec une spécialisation sur les technologies modernes.
+        - Avez-vous utilisé un LLM ? Si oui, comment intégrez-vous les LLM à chaque étape de votre code ?
+            . Oui, j'ai utilisé l'IA comme support pour le débogage (notamment pour l'erreur de module 
+                Firebase) et pour optimiser la structure de mon code. Elle m'aide à comprendre plus 
+                rapidement les erreurs de compilation et à structurer ma documentation.
